@@ -10,24 +10,6 @@ import os
 import copy
 import subprocess
 import glob
-import json
-import matplotlib.pyplot as plt
-import pandas as pd
-import scipy.stats as st
-import seaborn as sns
-from statannot import add_stat_annotation
-from lifelines import KaplanMeierFitter
-from lifelines.statistics import logrank_test
-from lifelines.plotting import add_at_risk_counts
-from matplotlib.backends.backend_pdf import PdfPages
-from matplotlib.ticker import PercentFormatter
-#from numba import jit
-import matplotlib
-from matplotlib.colors import ListedColormap, BoundaryNorm
-from matplotlib import gridspec
-import numpy as np
-from mpl_toolkits.axes_grid1.inset_locator import inset_axes
-from decimal import Decimal, ROUND_HALF_UP, ROUND_HALF_EVEN
 
 chrid_list = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', 'X', 'Y']
 
