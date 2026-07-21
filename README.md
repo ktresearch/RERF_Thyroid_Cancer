@@ -2,7 +2,7 @@
 
 ---
 
-This repository contains all code required to reproduce the analyses presented in the article **"DNA extracted from aged formalin-fixed paraffin-embedded specimens of patients with papillary thyroid carcinomas can be used for whole exome sequencing"**, published in *Journal of Clinical Laboratory Analysis*.
+This repository contains all code required to reproduce the analyses presented in the article **"DNA extracted from aged formalin-fixed paraffin-embedded specimens of patients with papillary thyroid carcinomas can be used for whole exome sequencing"**, published in *XXX*.
 
 ## Requirements
 
